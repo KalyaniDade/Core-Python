@@ -6,3 +6,4 @@ def rec(*args,s=0):
     return args[0]+rec(*args[1:])
 print(rec(10,20,30,40,50))
 
+
